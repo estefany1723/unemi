@@ -1,0 +1,11 @@
+KIT DIGITAL INCLUSIVO UNEMI · PUBLICACIÓN EN GITHUB PAGES
+
+1. Descomprime el ZIP. Sube su contenido directamente a la raíz del repositorio unemi, no la carpeta que contiene los archivos ni el ZIP.
+2. La raíz debe contener index.html, contenidos.html, recursos.html, actividades.html, evaluacion.html, assets/ y recursos/.
+3. Reemplaza el index anterior. Elimina la antigua carpeta SITIO_WEB y no publiques ENTREGA_PRIVADA.
+4. En Settings > Pages, configura Deploy from a branch, selecciona la rama principal (main, o el nombre que aparezca) y / (root). Guarda.
+5. Una vez completado el despliegue, abre https://estefany1723.github.io/unemi/ y actualiza con Ctrl+F5.
+
+Los enlaces son relativos: el sitio funciona en la raíz del repositorio y desde una carpeta local. No añadas una etiqueta base con SITIO_WEB.
+Las fotos del equipo siguen en assets/team1.png a team4.png; reemplaza solo con imágenes autorizadas.
+La validación del equipo, las firmas y el enlace final son tareas de entrega.
