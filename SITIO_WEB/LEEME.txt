@@ -1,0 +1,7 @@
+UNEMI | KIT DIGITAL INCLUSIVO · DUA 3.0
+Versión 2.0 · Diseño basado en el logo aportado y la portada de la Actividad 2.
+Abre index.html o sube SOLO la carpeta SITIO_WEB a tu hosting. No requiere base de datos.
+Fotos del equipo: sustituye assets/team1.png, team2.png, team3.png y team4.png por fotos autorizadas (formato PNG). Los archivos actuales son marcadores, no fotos reales.
+Contenido: cinco pestañas, lectura y mapa visual interactivo, dos recursos PDF/Word, diagnóstico, constructor de prompts, práctica y evaluación. El constructor no llama a una IA: usa ChatGPT para generar el borrador real. Las evidencias HTML descargables pueden imprimirse como PDF. No hay almacenamiento en servidor.
+Para incorporar un video subtitulado, edita data-video-id en contenidos.html con el ID de YouTube (11 caracteres); el contenido ya ofrece dos formatos sin video.
+Entrega: conservar ENTREGA_PRIVADA fuera del hosting. Completar número de grupo, firmas reales, enlace publicado y validación de ambos recursos. La actividad exige Google Sites: incrusta las cinco páginas alojadas o solicita autorización para presentar HTML directamente. Verifica permisos desde otra cuenta.
